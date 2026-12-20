@@ -1,0 +1,175 @@
+code,country,region,protected
+ABW,Aruba,LCN,0.4
+AGO,Angola,SSF,0.0
+ALB,Albania,ECS,3.4
+ARE,United Arab Emirates,MEA,12.0
+ARG,Argentina,LCN,12.0
+ASM,American Samoa,EAS,8.7
+ATG,Antigua and Barbuda,LCN,0.7
+AUS,Australia,EAS,45.4
+AZE,Azerbaijan,ECS,1.0
+BEL,Belgium,ECS,38.3
+BEN,Benin,SSF,0.8
+BGD,Bangladesh,SAS,8.6
+BGR,Bulgaria,ECS,8.2
+BHR,Bahrain,MEA,21.4
+BHS,"Bahamas, The",LCN,7.7
+BIH,Bosnia and Herzegovina,ECS,0.0
+BLZ,Belize,LCN,20.4
+BMU,Bermuda,NAC,0.0
+BRA,Brazil,LCN,26.6
+BRB,Barbados,LCN,0.0
+BRN,Brunei Darussalam,EAS,0.0
+CAN,Canada,NAC,9.2
+CHL,Chile,LCN,41.2
+CHN,China,EAS,4.8
+CIV,Côte d'Ivoire,SSF,0.2
+CMR,Cameroon,SSF,11.4
+COD,"Congo, Dem. Rep.",SSF,0.5
+COG,"Congo, Rep.",SSF,14.1
+COL,Colombia,LCN,41.1
+COM,Comoros,SSF,0.4
+CPV,Cabo Verde,SSF,0.1
+CRI,Costa Rica,LCN,28.4
+CUB,Cuba,LCN,4.2
+CUW,Curaçao,LCN,0.0
+CYM,Cayman Islands,LCN,0.1
+CYP,Cyprus,ECS,8.6
+DEU,Germany,ECS,45.3
+DJI,Djibouti,MEA,0.2
+DMA,Dominica,LCN,0.1
+DNK,Denmark,ECS,27.1
+DOM,Dominican Republic,LCN,13.3
+DZA,Algeria,MEA,0.1
+ECU,Ecuador,LCN,19.3
+EGY,"Egypt, Arab Rep.",MEA,5.1
+ERI,Eritrea,SSF,0.0
+ESP,Spain,ECS,19.0
+EST,Estonia,ECS,19.2
+FIN,Finland,ECS,11.8
+FJI,Fiji,EAS,0.9
+FRA,France,ECS,49.2
+FRO,Faroe Islands,ECS,0.0
+FSM,"Micronesia, Fed. Sts.",EAS,0.0
+GAB,Gabon,SSF,26.8
+GBR,United Kingdom,ECS,46.8
+GEO,Georgia,ECS,0.8
+GHA,Ghana,SSF,0.0
+GIB,Gibraltar,ECS,14.2
+GIN,Guinea,SSF,0.6
+GMB,"Gambia, The",SSF,0.7
+GNB,Guinea-Bissau,SSF,9.1
+GNQ,Equatorial Guinea,SSF,0.3
+GRC,Greece,ECS,4.7
+GRD,Grenada,LCN,0.1
+GRL,Greenland,ECS,4.2
+GTM,Guatemala,LCN,0.9
+GUM,Guam,EAS,0.0
+GUY,Guyana,LCN,0.0
+HKG,"Hong Kong SAR, China",EAS,0.0
+HND,Honduras,LCN,4.9
+HRV,Croatia,ECS,9.3
+HTI,Haiti,LCN,1.8
+IDN,Indonesia,EAS,3.0
+IMN,Isle of Man,ECS,10.8
+IND,India,SAS,0.3
+IRL,Ireland,ECS,2.4
+IRN,"Iran, Islamic Rep.",MEA,0.9
+IRQ,Iraq,MEA,0.0
+ISL,Iceland,ECS,0.5
+ISR,Israel,MEA,0.6
+ITA,Italy,ECS,11.0
+JAM,Jamaica,LCN,0.7
+JOR,Jordan,MEA,2.8
+JPN,Japan,EAS,13.8
+KAZ,Kazakhstan,ECS,52.5
+KEN,Kenya,SSF,0.7
+KHM,Cambodia,EAS,1.5
+KIR,Kiribati,EAS,11.9
+KNA,St. Kitts and Nevis,LCN,4.5
+KOR,"Korea, Rep.",EAS,2.3
+KWT,Kuwait,MEA,3.2
+LBN,Lebanon,MEA,0.2
+LBR,Liberia,SSF,0.1
+LBY,Libya,MEA,0.6
+LCA,St. Lucia,LCN,0.3
+LKA,Sri Lanka,SAS,0.3
+LTU,Lithuania,ECS,23.2
+LVA,Latvia,ECS,16.4
+MAF,St. Martin (French part),LCN,97.0
+MAR,Morocco,MEA,0.3
+MCO,Monaco,ECS,100.0
+MDG,Madagascar,SSF,1.4
+MDV,Maldives,SAS,0.1
+MEX,Mexico,LCN,22.6
+MHL,Marshall Islands,EAS,0.3
+MLT,Malta,MEA,7.8
+MMR,Myanmar,EAS,0.6
+MNE,Montenegro,ECS,5.3
+MNP,Northern Mariana Islands,EAS,32.4
+MOZ,Mozambique,SSF,2.1
+MRT,Mauritania,SSF,3.7
+MUS,Mauritius,SSF,0.0
+MYS,Malaysia,EAS,4.8
+NAM,Namibia,SSF,1.7
+NCL,New Caledonia,EAS,96.5
+NGA,Nigeria,SSF,0.0
+NIC,Nicaragua,LCN,3.6
+NLD,Netherlands,ECS,33.5
+NOR,Norway,ECS,1.0
+NRU,Naoero,EAS,0.0
+NZL,New Zealand,EAS,30.4
+OMN,Oman,MEA,16.2
+PAK,Pakistan,MEA,1.2
+PAN,Panama,LCN,26.3
+PER,Peru,LCN,7.9
+PHL,Philippines,EAS,1.6
+PLW,Palau,EAS,98.0
+PNG,Papua New Guinea,EAS,0.1
+POL,Poland,ECS,24.0
+PRI,Puerto Rico (US),LCN,2.1
+PRK,"Korea, Dem. People's Rep.",EAS,0.0
+PRT,Portugal,ECS,16.9
+PSE,West Bank and Gaza,MEA,0.0
+PYF,French Polynesia,EAS,87.4
+QAT,Qatar,MEA,2.3
+ROU,Romania,ECS,21.5
+RUS,Russian Federation,ECS,2.2
+SAU,Saudi Arabia,MEA,3.5
+SDN,Sudan,SSF,17.0
+SEN,Senegal,SSF,3.1
+SGP,Singapore,EAS,0.0
+SLB,Solomon Islands,EAS,0.1
+SLE,Sierra Leone,SSF,1.7
+SLV,El Salvador,LCN,0.8
+SOM,"Somalia, Fed. Rep.",SSF,0.0
+STP,São Tomé and Principe,SSF,0.0
+SUR,Suriname,LCN,1.5
+SVN,Slovenia,ECS,2.9
+SWE,Sweden,ECS,16.1
+SXM,Sint Maarten (Dutch part),LCN,5.1
+SYC,Seychelles,SSF,32.6
+SYR,Syrian Arab Republic,MEA,0.2
+TCA,Turks and Caicos Islands,LCN,0.2
+TGO,Togo,SSF,0.7
+THA,Thailand,EAS,5.0
+TKM,Turkmenistan,ECS,4.2
+TLS,Timor-Leste,EAS,0.7
+TON,Tonga,EAS,0.1
+TTO,Trinidad and Tobago,LCN,0.1
+TUN,Tunisia,MEA,1.1
+TUR,Türkiye,ECS,1.7
+TUV,Tuvalu,EAS,0.0
+TZA,Tanzania,SSF,2.3
+UKR,Ukraine,ECS,21.6
+URY,Uruguay,LCN,1.5
+USA,United States,NAC,19.0
+VCT,St. Vincent and the Grenadines,LCN,0.2
+VEN,"Venezuela, RB",LCN,4.4
+VGB,British Virgin Islands,LCN,0.0
+VIR,Virgin Islands (US),LCN,0.8
+VNM,Viet Nam,EAS,0.5
+VUT,Vanuatu,EAS,0.0
+WSM,Samoa,EAS,0.2
+YEM,"Yemen, Rep.",MEA,0.4
+ZAF,South Africa,SSF,15.4

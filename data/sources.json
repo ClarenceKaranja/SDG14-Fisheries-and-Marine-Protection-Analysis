@@ -1,0 +1,29 @@
+[
+  {
+    "code": "ER.FSH.CAPT.MT",
+    "file": "data/raw/ER.FSH.CAPT.MT.zip",
+    "url": "https://api.worldbank.org/v2/en/indicator/ER.FSH.CAPT.MT?downloadformat=csv",
+    "world_bank_last_updated": "2026-11-11",
+    "retrieved": "2026-12-19",
+    "sha256": "7bcb5dc483159dcc5645fc4d11af5299a5d8971922bed09739ec1ef2049b5e59",
+    "licence": "CC BY 4.0"
+  },
+  {
+    "code": "ER.FSH.AQUA.MT",
+    "file": "data/raw/ER.FSH.AQUA.MT.zip",
+    "url": "https://api.worldbank.org/v2/en/indicator/ER.FSH.AQUA.MT?downloadformat=csv",
+    "world_bank_last_updated": "2026-12-16",
+    "retrieved": "2026-12-19",
+    "sha256": "47a33c8b0f40c108c230ce8f31e990bd167a3e8ef72ccae339bda11e4bc61d34",
+    "licence": "CC BY 4.0"
+  },
+  {
+    "code": "ER.MRN.PTMR.ZS",
+    "file": "data/raw/ER.MRN.PTMR.ZS.zip",
+    "url": "https://api.worldbank.org/v2/en/indicator/ER.MRN.PTMR.ZS?downloadformat=csv",
+    "world_bank_last_updated": "2026-12-16",
+    "retrieved": "2026-12-19",
+    "sha256": "d962de2b2987cc1a0dff1f61d70da8c0d269618749e179286a9a314522cfa895",
+    "licence": "CC BY 4.0"
+  }
+]
